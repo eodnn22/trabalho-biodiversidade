@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oceano em Perigo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>Oceano em Perigo: Descubra e Salve as Espécies Marinhas Ameaçadas</h1>
+    <nav>
+      <ul>
+        <li><a href="#catalogo">Catálogo</a></li>
+        <li><a href="#jogo">Jogo</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="catalogo">
+      <h2>Catálogo de Espécies Ameaçadas</h2>
+      <input type="text" id="barraPesquisa" placeholder="Pesquisar espécie...">
+      <div id="listaEspecies">
+        <!-- Aqui serão adicionados os cards das espécies via JavaScript -->
+      </div>
+    </section>
+
+    <section id="jogo">
+      <h2>Jogo: Poluição Marinha! Limpe o Oceano!</h2>
+      <p>Use as setas do teclado para mover o submarino e coletar o lixo.</p>
+      <div id="jogoContainer">
+        <canvas id="meuCanvas" width="600" height="400"></canvas>
+      </div>
+      <p>Lixo Coletado: <span id="pontuacao">0</span></p>
+    </section>
+
+    <section id="sobre">
+      <h2>Sobre o Projeto</h2>
+      <p>Informações sobre o projeto e a equipe: feito por Daniel, Arão, Matheus, Leandro</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 - 2A Preservando a Vida Marinha</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
